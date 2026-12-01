@@ -1,0 +1,56 @@
+{
+  "name": "dsh-call-confirm",
+  "version": "0.1.0",
+  "description": "调用确认：每次调用模型之前先弹窗问你一声，放行前还要算对一道随难度定档的数学题（题目越难、这一轮想得越久）；只在上班时段拦，节假日不打扰。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "screenshots.json",
+    "assets"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2",
+    "node": ">=22.19"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "gate",
+    "approval",
+    "popup",
+    "safety"
+  ],
+  "license": "MIT",
+  "author": "yzptdzy0501",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yzptdzy0501/dsh-call-confirm.git"
+  },
+  "homepage": "https://github.com/yzptdzy0501/dsh-call-confirm#readme",
+  "bugs": {
+    "url": "https://github.com/yzptdzy0501/dsh-call-confirm/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

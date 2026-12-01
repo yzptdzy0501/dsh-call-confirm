@@ -1,0 +1,5 @@
+node_modules/
+*.log
+*.out.txt
+*.err.txt
+.DS_Store

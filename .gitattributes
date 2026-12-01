@@ -1,0 +1,6 @@
+# 仓库里统一存 LF；只有 PowerShell 脚本在检出时必须是 CRLF。
+# lib/confirm.ps1 还要求带 UTF-8 BOM（PowerShell 5.1 按 ANSI 码页读 .ps1，
+# 没有 BOM 时中文注释会让解析器崩），BOM 是文件内容的一部分，git 不会动它。
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
